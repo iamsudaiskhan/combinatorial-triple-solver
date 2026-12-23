@@ -12,13 +12,13 @@ For g = 10 that means placing 4,960 triples into 496 groups. A freelance client 
 
 ## Results
 
-One run per case on a 2-core cloud machine. The solver handles every case from g = 1 to 10, and all ten answers pass `validator.py`, which shares no code with the solver.
+Timed on a 2-core cloud machine: one run per case, seven for g = 10. The solver handles every case from g = 1 to 10, and all ten answers pass `validator.py`, which shares no code with the solver.
 
 | g | numbers | groups | triples | time |
 |---|---|---|---|---|
 | 5 | 17 | 136 | 680 | 1.5 s |
 | 8 | 26 | 325 | 2,600 | 7.0 s |
-| 10 | 32 | 496 | 4,960 | 9.7 s |
+| 10 | 32 | 496 | 4,960 | 10–17 s |
 
 Each run saves its answer in `solutions/`.
 
