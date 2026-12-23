@@ -1,5 +1,7 @@
 # Combinatorial triple solver
 
+[![tests](https://github.com/iamsudaiskhan/combinatorial-triple-solver/actions/workflows/tests.yml/badge.svg)](https://github.com/iamsudaiskhan/combinatorial-triple-solver/actions/workflows/tests.yml)
+
 Take the numbers 0 to y − 1, where y = 3g + 2. Split **every** possible triple into groups so that:
 
 - each group has g triples that share no numbers, so it leaves out exactly two numbers
